@@ -1,5 +1,10 @@
 # AI Session Manager
 
+> **Archived (2026-11-28).** This prototype is superseded by
+> [agentsview](https://github.com/alyssaheeter/agentsview), which covers session listing,
+> search, resume commands and usage for far more tools. No further work is planned here.
+> The path-traversal checks in `scripts/smoke-test.mjs` are kept as a reference pattern.
+
 A small Vite + React app that lists your local AI-coding-CLI conversations
 across **multiple tools**, lets you search/filter them, preview the last 30
 messages, and copy a ready-to-run command to resume any session.
